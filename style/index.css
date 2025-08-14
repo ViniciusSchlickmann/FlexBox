@@ -1,0 +1,64 @@
+.container1, .container2 {
+    display: flex;
+}
+
+#um {
+    background-color: red;
+    width: 75%;
+    height: 350px;
+}
+
+#dois {
+    background-color: blueviolet;
+    width: 25%;
+    height: 350px;
+}
+
+#tres {
+    background-color: green;
+    width: 33.33%;
+    height: 150px;
+}
+
+#quatro {
+    background-color: orange;
+    width: 33.33%;
+    height: 150px;
+}
+
+#cinco {
+    background-color: pink;
+    width: 33.33%;
+    height: 150px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#guguzin {
+    display: flex;
+}
+
+.dot {
+    width: 20px;
+    height: 20px;
+}
+
+.icon {
+    width: 25px;
+    height: 25px;
+}
